@@ -1,0 +1,40 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets/
+
+# Google Cloud / service account keys
+neuroassistant-*.json
+*credentials*.json
+*service_account*.json
+*service-account*.json
+
+# Runtime data
+chroma_db/
+data/
+cache/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~

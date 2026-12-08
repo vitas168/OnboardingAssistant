@@ -1,0 +1,112 @@
+Answers
+"If an employee asks about a performance review by their manager:
+- Reviews are held once a quarter following a 1:1 meeting.
+- Criteria: goal achievement, engagement, compliance with policies and company values.
+- 5 business days before the meeting, the employee completes a self-assessment in the HR portal (My Career → Performance Review).
+- The manager prepares feedback and agrees on goals for the next quarter.
+- The final rating is recorded in the HR portal; if the employee disagrees, they can contact their department's HR business partner."
+"If an employee asks how to submit a vacation request:
+- Vacation is requested in the HR portal: Requests → Vacation → specify the dates and vacation type (annual, unpaid — by agreement).
+- Submit the request at least 14 calendar days before the vacation starts (21 days for vacations of 14+ days).
+- After submission, the request goes to the direct manager for approval, then to HR.
+- The request status is shown in the portal; if rejected, a notification with a comment is sent.
+- The remaining vacation balance is shown in My Vacation Balance."
+"If the question is about employee bonuses (company policy):
+- Bonuses are accrued at the end of each quarter based on team and individual KPIs.
+- The bonus amount depends on the position, the manager's performance review, and the unit's financial results.
+- Payment is made together with the salary for the month following the reporting quarter.
+- The terms and calculation formula are described in the Motivation Policy (available in the corporate library on the portal).
+- Questions about a specific amount should be addressed to the manager or the Finance department (see department contacts)."
+"If the question is about production safety:
+- PPE is mandatory in production areas: helmet, goggles, gloves, safety footwear — depending on the work zone.
+- Before entering the area, complete a safety briefing with the responsible safety officer and sign the log.
+- During the first 2 weeks of onboarding, it is prohibited to be in the area without a mentor.
+- In case of an incident or hazardous situation, immediately inform the shift manager and call 101 (internal) / 112 (external).
+- The fire safety and occupational health course is mandatory in the first week (see the onboarding checklist)."
+"Department contacts (for new employees):
+- Production: shift mentor — assigned by HR on the start date; onboarding coordinator — adaptation-prod@example.com, ext. 2101.
+- Marketing: content team lead — adaptation-mkt@example.com, ext. 3205; department HR partner — adaptation-hr-bp@example.com.
+- Finance: payroll and vacation questions — payroll team, payroll@example.com, ext. 4100; bonus and KPI questions — curator-kpi@example.com, ext. 4102.
+- General onboarding questions: HR team, adaptation-hr@example.com, ext. 1000."
+"If an employee asks how to set up corporate email:
+1) Open the portal onboarding.example.com → Work Tools → Email.
+2) Sign in with the corporate login (issued by HR on the first day).
+3) On first sign-in, change the temporary password (at least 12 characters, letters and numbers).
+4) Add the mailbox to Outlook or the web client: server mail.example.com, IMAP/SMTP parameters are in the instructions on the portal.
+5) Enable two-factor authentication in the Security section.
+6) Set the email signature: use the Corporate Signature template in Outlook settings — download it from the portal."
+"If an employee asks how to set up the corporate messenger:
+1) Install the TeamTalk app (link on the portal onboarding.example.com).
+2) Sign in via SSO (the ""Sign in as employee"" button) — use the same login as for the portal.
+3) Join the channels: #general-chat, #my-department (the name is filled in automatically), #hr-news.
+4) For the first week, enable notifications only for mentions and direct messages (Settings → Notifications).
+5) Add a profile photo and the status ""New employee"" — optional, but it helps colleagues recognize you."
+"If an employee asks how to set up CRM:
+1) Request access from your manager (the ""CRM Employee"" role in ServiceDesk).
+2) After approval, you will receive an email with a link to crm.example.com and instructions.
+3) First sign-in: login = corporate email, password from the email (change it on sign-in).
+4) Take the CRM introductory tour (the ""Training"" button in the top-right corner, ~15 minutes).
+5) For the Marketing and Production departments, additional modules are connected by the CRM administrator; this takes up to 2 business days."
+"First-week onboarding checklist:
+- Day 1: get your badge, workstation, and access; meet your manager and mentor.
+- Days 1–2: review the company policies on the portal (Documents → mandatory reading).
+- By the end of the week: complete the fire safety course (e-learning, certificate in the HR portal).
+- By the end of the week: meet your department colleagues (1:1 meetings according to the mentor's list).
+- Set up email, messenger, and CRM (following the instructions on the portal).
+- Write down questions for the end-of-week meeting with your mentor."
+"First-month onboarding checklist:
+- Weeks 2–4: complete all introductory role-specific trainings (list in the HR portal → My Learning).
+- By the end of week 3: submit your first assignment to the manager (the format is agreed at the kick-off meeting — report, mini-project, or checklist).
+- Participate in weekly team syncs.
+- Complete the intermediate onboarding survey (HR will send a link on day 25).
+- If you have difficulties, contact your mentor, HR partner, or this assistant."
+"Examples of successful onboarding (for new employees):
+- A Marketing analyst completed all trainings within a month, set up CRM, and by the end of week 4 independently prepared the first campaign report — the mentor noted a ""confident start"".
+- A Production engineer completed safety briefings in the first week, was allowed into the area with a mentor by week 2, and by the end of the month submitted the first assignment — a workplace audit checklist.
+- A Finance specialist mastered the HR portal and the vacation approval process within 3 weeks and helped a colleague from an adjacent department — the case was discussed at the general onboarding call.
+- General advice: write down questions as they arise, do not postpone mandatory courses until the end of the week, and use your mentor as your main resource."
+"If an employee asks about the work schedule:
+- Standard office hours: Monday–Friday, 09:00–18:00 (lunch 13:00–14:00).
+- In production, the schedule is 2/2 shifts; the exact shift schedule is published in the HR portal (My Schedule) and duplicated by the shift mentor.
+- Flexible start/end of the day (±1 hour) is possible by agreement with the manager; it is recorded in the TeamTalk status.
+- Remote work — up to 2 days per week for roles that do not require on-site presence; approval via HR portal → Requests → Remote Work."
+"If the question is about corporate culture and values:
+- Key values: respect for people, responsibility for results, open feedback, safety (especially in production).
+- Within teams, people usually address each other informally; use ""you"" (formal) with your manager until you agree otherwise at a 1:1.
+- Decisions are recorded in writing (TeamTalk or meeting minutes); verbal agreements without a record are not considered binding.
+- The Code of Business Conduct and the Anti-Corruption Policy are mandatory reading in the first week (portal → Documents)."
+"If an employee asks about corporate events and traditions:
+- Weekly company-wide sync — Mondays at 10:00 (join via the link in the calendar and in the #company-sync channel).
+- ""Coffee with the CEO"" for new employees — once a month; HR sends an invitation in weeks 3–4 of onboarding.
+- Team birthdays and anniversaries — a short greeting in #general-chat; gifts and collections are voluntary, with no pressure.
+- Corporate holidays (summer picnic, New Year party) are announced 2–3 weeks in advance; participation is desirable but not mandatory."
+"If an employee asks about information security rules:
+- Lock your computer when you leave your workplace: Windows — Win+L, macOS — Control+Command+Q or lock via the Apple menu.
+- Never share your password, PIN, two-factor authentication code, or one-time codes with colleagues, managers, or ""support"" in messengers — IT and HR never ask for your password.
+- Use only the corporate login and password issued by HR or ServiceDesk; sharing credentials or signing in under someone else's account is prohibited.
+- Do not connect personal USB drives or external disks to your work computer without Information Security approval (ServiceDesk request → External Media Access).
+- Do not open suspicious attachments or links in emails; if in doubt, forward the email to security@example.com or create a ServiceDesk request → Security Incident.
+- Do not discuss confidential company information in personal messengers or social media; work data — only in corporate systems (email, TeamTalk, CRM, portal).
+- Do not leave papers with personal or business data on the printer or desk unattended; destroy them in a shredder (containers on each floor, see the map on the portal).
+- If you lose your badge, suspect password compromise, or data leakage — immediately inform ServiceDesk (ext. 1099) and your manager.
+- The full Information Security policy is on the portal onboarding.example.com → Documents → Information Security; the introductory course is mandatory in the first week (see the onboarding checklist)."
+"If an employee asks how to get an office pass and how to use it:
+- The pass is issued on the first working day: HR registers the employee in the access control system and schedules a time at the security desk (usually 09:00–09:30, main entrance, Onboarding desk).
+- To apply, you need: passport, signed employment contract, 3×4 photo (can be taken on site at the photo booth near the reception).
+- The pass is issued in person after signing the log; a temporary guest pass is valid for up to 3 business days if the permanent pass is not ready yet.
+- The pass is personal: it is prohibited to give it to colleagues, let other people through the turnstile, or leave it at the reception desk.
+- Touch the pass to the reader at the turnstile when entering and leaving; do not ""tailgate"" behind another employee — everyone passes separately.
+- Always wear the pass visibly (lanyard or clip); being in the office without a pass is prohibited.
+- If the pass is lost or damaged — immediately inform security (ext. 1100) and HR (adaptation-hr@example.com); the old pass is blocked, and a new one is issued within 1 business day (ServiceDesk request → Pass / Access Control).
+- Guests and contractors are registered by the host employee: ServiceDesk request → Guest Pass at least 1 business day in advance; meet the guest at the turnstile and accompany them on the premises.
+- At the end of the workday, do not leave the pass at the workplace; upon dismissal or a long absence, return it to HR or the security desk."
+"If an employee asks about parking near the office:
+- The corporate parking lot is on level −1 (entrance from Example Street, barrier at the main entrance); the layout and space numbering are on the portal onboarding.example.com → Office → Parking.
+- A permanent space is assigned by request in the HR portal: Requests → Parking Space; processing takes up to 3 business days. Priority is given to employees with medical indications and shift schedules in production.
+- Before the request is approved, you can use the guest area (spaces 1–20, by the wall to the left of the entrance) — free for up to 1 business day, then by agreement with HR.
+- To enter the parking lot, you need your employee pass: touch it to the reader at the barrier; a guest parking pass is arranged in ServiceDesk → Guest Parking (car number, date, guest name).
+- Speed on the parking premises — no more than 10 km/h; pedestrians have priority. Park only in marked spaces; spaces for employees with limited mobility and EV charging (2 spaces near elevator B) — only with the appropriate permit.
+- Prohibited: leaving the car overnight without approval (except for shift staff), repairs and washing in the parking lot, transferring the pass/key fob to third parties for free entry.
+- In case of a breakdown or accident in the parking lot — inform security (ext. 1100) and the building administrator; if another car blocks you — the same number or ServiceDesk.
+- Alternative to the corporate parking lot: the municipal parking lot on Example Street (200 m from the office, according to city rules); bicycle spaces and covered parking — at the side entrance (no pass required, bring your own lock).
+- Questions about payment, parking violation fines, and key fob deposit refunds — to the Facilities department, aho-parking@example.com, ext. 1150."
